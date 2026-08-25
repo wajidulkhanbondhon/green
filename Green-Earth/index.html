@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Green Earth — grow a greener Bangladesh one tree at a time."
+    />
+    <title>Green Earth — Plant a Tree</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="nav-inner container">
+        <a class="brand" href="#home" aria-label="Green Earth home">
+          <span class="brand-mark">🌱</span>
+          <span>Green Earth</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#plants">Plants</a>
+          <a href="#about">About</a>
+          <a href="#impact">Impact</a>
+        </nav>
+        <a class="nav-cta" href="#plant-form">Plant a Tree</a>
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">
+          ☰
+        </button>
+      </div>
+      <div class="mobile-nav" id="mobileNav">
+        <a href="#home">Home</a><a href="#plants">Plants</a
+        ><a href="#about">About</a><a href="#impact">Impact</a
+        ><a href="#plant-form">Plant a Tree</a>
+      </div>
+    </header>
+
+    <main>
+      <section
+        class="hero"
+        id="home"
+        style="
+          background-image:
+            url(&quot;assets/leaf-accent.png&quot;),
+            linear-gradient(180deg, #dff5e5 0%, #f2faf4 100%);
+        "
+      >
+        <div class="hero-leaf hero-leaf-left">🌿</div>
+        <div class="hero-content container">
+          <img
+            class="hero-plant"
+            src="assets/hero-plant.png"
+            alt="Green plant"
+          />
+          <div class="hero-copy">
+            <p class="eyebrow">GREEN EARTH CAMPAIGN</p>
+            <h1>Plant Trees, Grow a<br /><span>Greener Future</span></h1>
+            <p>
+              Join our mission to make Bangladesh greener, healthier, and more
+              beautiful—one tree at a time.
+            </p>
+            <a class="primary-btn" href="#plant-form"
+              >Plant a Tree <span>→</span></a
+            >
+          </div>
+          <img
+            class="hero-plant hero-plant-right"
+            src="assets/hero-plant.png"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+      </section>
+
+      <section class="plants-section section" id="plants">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">EXPLORE OUR COLLECTION</p>
+            <h2>Choose a Tree for Your <span>Future</span></h2>
+            <p>Discover beautiful trees and help create a greener tomorrow.</p>
+          </div>
+          <div class="plant-layout">
+            <aside class="categories-panel">
+              <div class="panel-title">Categories</div>
+              <div id="categoryList" class="category-list">
+                <button class="category-btn active" data-category="all">
+                  All Trees
+                </button>
+              </div>
+            </aside>
+            <section class="catalog" aria-label="Plant catalog">
+              <div id="loading" class="loading-state">
+                <div class="spinner"></div>
+                <p>Growing your plant collection...</p>
+              </div>
+              <div id="plantGrid" class="plant-grid"></div>
+              <div id="emptyState" class="empty-state hidden">
+                No trees found in this category.
+              </div>
+            </section>
+            <aside class="cart-panel">
+              <div class="cart-title"><span>🛒</span> Your Cart</div>
+              <div id="cartList" class="cart-list">
+                <p class="cart-empty">Your cart is empty.</p>
+              </div>
+              <div class="cart-total">
+                <span>Total</span
+                ><strong>৳<span id="cartTotal">0</span></strong>
+              </div>
+              <a href="#plant-form" class="checkout-btn"
+                >Plant These Trees <span>→</span></a
+              >
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section section" id="about">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">WHY IT MATTERS</p>
+            <h2>About the <span>Campaign</span></h2>
+          </div>
+          <div class="about-grid">
+            <div class="about-image-wrap">
+              <img src="assets/about-plant.png" alt="Healthy green plant" />
+            </div>
+            <div class="about-copy">
+              <h3>Small actions. Big impact.</h3>
+              <p>
+                Green Earth is a community-driven tree planting campaign focused
+                on restoring nature and building a healthier future for
+                everyone.
+              </p>
+              <ul>
+                <li>
+                  <span>✓</span> Plant native trees that support local
+                  biodiversity.
+                </li>
+                <li>
+                  <span>✓</span> Create cleaner air and cooler communities.
+                </li>
+                <li>
+                  <span>✓</span> Inspire the next generation to care for nature.
+                </li>
+              </ul>
+              <a href="#plant-form" class="text-link"
+                >Become a part of the movement →</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="impact-section section" id="impact">
+        <div class="container">
+          <div class="section-heading light">
+            <p class="eyebrow">TOGETHER WE CAN</p>
+            <h2>Our <span>Impact</span></h2>
+          </div>
+          <div class="impact-grid">
+            <div class="impact-card">
+              <strong>1M+</strong><span>Trees Planted</span>
+            </div>
+            <div class="impact-card">
+              <strong>500K+</strong><span>Happy Volunteers</span>
+            </div>
+            <div class="impact-card">
+              <strong>120+</strong><span>Green Communities</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section section" id="plant-form">
+        <div class="container form-container">
+          <div class="section-heading light">
+            <p class="eyebrow">MAKE A DIFFERENCE</p>
+            <h2>Plant a Tree <span>Today</span></h2>
+            <p>
+              Choose how many trees you want to plant and join the movement.
+            </p>
+          </div>
+          <form id="treeForm" class="tree-form">
+            <label
+              ><span>Your Name</span
+              ><input
+                id="name"
+                type="text"
+                placeholder="Enter your name"
+                required
+            /></label>
+            <label
+              ><span>Email Address</span
+              ><input
+                id="email"
+                type="email"
+                placeholder="you@example.com"
+                required
+            /></label>
+            <label
+              ><span>Number of Trees</span
+              ><input
+                id="treeCount"
+                type="number"
+                min="1"
+                placeholder="e.g. 5"
+                required
+            /></label>
+            <button class="primary-btn form-btn" type="submit">
+              Plant a Tree <span>→</span>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="brand">
+          <span class="brand-mark">🌱</span><span>Green Earth</span>
+        </div>
+        <p>© 2026 Green Earth. Made for a greener Bangladesh.</p>
+        <div class="footer-links">
+          <a href="#home">Home</a><a href="#plants">Plants</a
+          ><a href="#about">About</a>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      class="modal hidden"
+      id="plantModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal-backdrop" id="modalBackdrop"></div>
+      <div class="modal-card">
+        <button class="modal-close" id="modalClose" aria-label="Close">
+          ×
+        </button>
+        <img id="modalImage" src="assets/plant-card.png" alt="Plant" />
+        <div class="modal-content">
+          <span id="modalCategory" class="pill">Plant</span>
+          <h2 id="modalTitle">Plant Name</h2>
+          <p id="modalDescription"></p>
+          <div class="modal-meta">
+            <strong>৳<span id="modalPrice">0</span></strong
+            ><button id="modalAdd" class="primary-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
